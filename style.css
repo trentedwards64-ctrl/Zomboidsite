@@ -33,4 +33,5 @@ tr:nth-child(even) td{background:#20262a}
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pick{position:relative}
 .win{color:var(--moss);font-weight:700}
 footer{border-top:1px solid var(--line);padding:20px 16px;color:var(--dim);text-align:center;font-size:14px}
+.rfilter{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}.rfilter input,.rfilter select{padding:10px 12px;border:2px solid var(--line);background:var(--panel);color:var(--ink);border-radius:4px;font-size:16px}.rfilter input{flex:1;min-width:220px}.rt td,.rt th{white-space:normal;text-align:left;vertical-align:top}.rt small{color:var(--sign)}tr[hidden]{display:none}
 @media(max-width:600px){.cmp{grid-template-columns:1fr}.stat{grid-template-columns:100px 1fr 50px}}
